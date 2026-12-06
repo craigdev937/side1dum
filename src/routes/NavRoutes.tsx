@@ -12,6 +12,8 @@ import { Quotes } from "../pages/quotes/Quotes";
 import { Recipes } from "../pages/recipes/Recipes";
 import { RDetail } from "../pages/recipes/RDetail";
 
+const basename = import.meta.env.PROD ? "/side1dum" : "/";
+
 const RouteList = createBrowserRouter([
     {
         path: "/",
@@ -52,7 +54,7 @@ const RouteList = createBrowserRouter([
             }
         ]
     }
-], { basename: "/side1dum" });
+], { basename });
 
 export const NavRoutes = () => {
     return (

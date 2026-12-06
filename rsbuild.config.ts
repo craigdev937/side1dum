@@ -1,10 +1,12 @@
 import { defineConfig } from "@rsbuild/core";
 import { pluginReact } from "@rsbuild/plugin-react";
 
+const isProd = process.env.NODE_ENV === "production";
+
 export default defineConfig({
     plugins: [pluginReact()],
     output: {
-        assetPrefix: "/side1dum/"
+        assetPrefix: isProd ? "/side1dum/" : "/"
     },
     server: {
         port: 6173,
